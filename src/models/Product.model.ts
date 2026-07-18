@@ -31,6 +31,9 @@ const productSchema = new Schema(
     //   type: Boolean,
     //   default: true,
     // },
+    public_id: {
+  type: String,
+},
   },
   { timestamps: true }
 );
