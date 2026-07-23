@@ -60,7 +60,7 @@ const orderSchema = new Schema(
     },
     paymentMethod: {
       type: String,
-      enum: ["cash", "visa", "instapay", "vodafoneCash"],
+      enum: ["cash", "visa", "instapay", "vodafoneCash" , "Apple Pay"],
       required: true,
     },
   },
